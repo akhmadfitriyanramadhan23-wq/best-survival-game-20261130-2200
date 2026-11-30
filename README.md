@@ -1,3 +1,7 @@
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/akhmadfitriyanramadhan23-wq/best-survival-game-20261130-2200/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/akhmadfitriyanramadhan23-wq/best-survival-game-20261130-2200/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
 # Embervale — Survive the Long Night
 
 **Wren, warden of Embervale, has five days to light the Beacon at Ember Peak — or the Long Night keeps her.**
@@ -70,3 +74,7 @@ Play in desktop Chrome. A logic self-test runs at `?test=1` (gather, craft, trad
 | `game/src/shots.js` | the four deterministic screenshot stagings |
 | `game/src/test.js` | headless logic self-test (`?test=1`) |
 | `game/src/main.js` | boot, the fixed-step loop, screens |
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yd8r37m9&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
